@@ -1,5 +1,5 @@
 from modelos.registro_horas import RegistroHoras
-from repositorios.base import RepositorioBase
+from .base import RepositorioBase
 
 
 class RegistroHorasRepositorio(RepositorioBase):

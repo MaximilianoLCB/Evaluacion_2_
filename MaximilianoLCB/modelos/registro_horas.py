@@ -1,7 +1,7 @@
 from datetime import date
 
-from entidad_auditable import EntidadAuditable
-
+from .entidad_auditable import EntidadAuditable
+from servicios.validador import Validador
 
 class RegistroHoras(EntidadAuditable):
     def __init__(self, fecha, cantidad_horas, descripcion_tareas, empleado, proyecto, id=None):

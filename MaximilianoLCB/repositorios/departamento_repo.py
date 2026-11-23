@@ -1,5 +1,5 @@
 from modelos.departamento import Departamento
-from repositorios.base import RepositorioBase
+from .base import RepositorioBase
 
 
 class DepartamentoRepositorio(RepositorioBase):

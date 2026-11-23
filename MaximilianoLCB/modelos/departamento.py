@@ -1,5 +1,5 @@
-from entidad_auditable import EntidadAuditable
-
+from modelos.entidad_auditable import EntidadAuditable
+from servicios.validador import Validador
 
 class Departamento(EntidadAuditable):
     def __init__(self, nombre, gerente=None, id=None):

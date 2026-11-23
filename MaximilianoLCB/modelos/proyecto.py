@@ -1,5 +1,5 @@
-from entidad_auditable import EntidadAuditable
-
+from .entidad_auditable import EntidadAuditable
+from servicios.validador import Validador
 
 class Proyecto(EntidadAuditable):
     def __init__(self, nombre, descripcion, fecha_inicio, id=None):

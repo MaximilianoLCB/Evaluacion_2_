@@ -1,4 +1,4 @@
-"""Validación y saneamiento de entradas (dependencia de Persona y RegistroHoras)."""
+"""Validación y saneamiento de entradas"""
 import re
 from datetime import date, datetime
 

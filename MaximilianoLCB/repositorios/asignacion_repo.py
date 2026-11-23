@@ -1,7 +1,7 @@
 from datetime import date
 
 from modelos.asignacion import Asignacion
-from repositorios.base import RepositorioBase
+from .base import RepositorioBase
 
 
 class AsignacionRepositorio(RepositorioBase):

@@ -1,5 +1,5 @@
 from modelos.empleado import Empleado
-from repositorios.base import RepositorioBase
+from .base import RepositorioBase
 
 _COLUMNAS = ("id_empleado, nombre, direccion, telefono, correo, fecha_inicio_contrato, "
              "salario_cifrado, id_departamento")

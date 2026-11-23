@@ -1,5 +1,7 @@
-import models.config
-from rol import Rol
+import config
+from .rol import Rol
+from servicios.cifrado import obtener_servicio_cifrado
+from servicios.validador import Validador
 
 PERMISOS = {
     Rol.ADMINISTRADOR: {"*"},

@@ -5,7 +5,7 @@ from datetime import date, datetime
 class Reporte(ABC):
     def __init__(self, titulo: str):
         if type(self) is Reporte:
-            raise TypeError("Reporte es abstracta y no se puede instanciar.")
+            raise TypeError("Reporte es abstracta y no se puede instanciar")
         self._titulo = titulo
         self._fecha_generacion = datetime.now()
         self._datos: list = []

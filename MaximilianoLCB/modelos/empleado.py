@@ -1,8 +1,10 @@
 from datetime import date
 
-from asignacion import Asignacion
-from persona import Persona
-from registro_horas import RegistroHoras
+from modelos.asignacion import Asignacion
+from modelos.persona import Persona
+from modelos.registro_horas import RegistroHoras
+from servicios.cifrado import obtener_servicio_cifrado
+from servicios.validador import Validador
 
 
 class Empleado(Persona):

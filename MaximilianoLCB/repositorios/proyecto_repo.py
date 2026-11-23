@@ -1,5 +1,5 @@
 from modelos.proyecto import Proyecto
-from repositorios.base import RepositorioBase
+from .base import RepositorioBase
 
 
 def _a_proyecto(fila) -> Proyecto:

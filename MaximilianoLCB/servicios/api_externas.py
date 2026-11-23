@@ -1,4 +1,3 @@
-"""Consumo seguro de APIs externas con requests (clima e indicadores económicos)."""
 import logging
 
 import requests
@@ -9,9 +8,9 @@ from servicios.validador import Validador
 
 log = logging.getLogger(__name__)
 
-URL_GEOCODING = "https://geocoding-api.open-meteo.com/v1/search"
-URL_CLIMA = "https://api.open-meteo.com/v1/forecast"
-URL_INDICADORES = "https://mindicador.cl/api"
+URL_GEOCODING ="https://geocoding-api.open-meteo.com/v1/search"
+URL_CLIMA ="https://api.open-meteo.com/v1/forecast"
+URL_INDICADORES ="https://mindicador.cl/api"
 
 CODIGOS_CLIMA = {0: "Despejado", 1: "Mayormente despejado", 2: "Parcialmente nublado", 3: "Nublado",
                  45: "Niebla", 48: "Niebla", 51: "Llovizna", 53: "Llovizna", 55: "Llovizna",

@@ -1,4 +1,4 @@
-"""Ejecutar una sola vez: crea el departamento inicial, un empleado y su usuario ADMINISTRADOR."""
+"""Ejecutar una sola vez:crea departamento inicial, un empleado y su usuario ADMINISTRADOR."""
 from getpass import getpass
 
 from excepciones import ErrorEcoTech

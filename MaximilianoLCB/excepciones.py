@@ -1,5 +1,4 @@
-"""Excepciones propias: sus mensajes son seguros para mostrar al usuario."""
-
+"""Excepciones"""
 
 class ErrorEcoTech(Exception):
     pass

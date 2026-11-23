@@ -1,4 +1,4 @@
-"""Cifrado reversible (Fernet) para datos sensibles y hash con sal (scrypt) para contraseñas."""
+"""Cifrado reversible (Fernet)"""
 import hashlib
 import hmac
 import os

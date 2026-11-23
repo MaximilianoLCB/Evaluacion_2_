@@ -1,4 +1,4 @@
-from repositorios.conexion import conexion
+from .conexion import conexion
 
 
 class RepositorioBase:

@@ -1,4 +1,3 @@
-"""Sistema de Gestión de EcoTech Solutions – punto de entrada (menú por consola)."""
 import logging
 from datetime import date
 from getpass import getpass

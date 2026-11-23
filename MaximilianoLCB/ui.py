@@ -1,4 +1,3 @@
-"""Funciones de lectura de datos por consola con validación (el programa no se detiene por entradas erróneas)."""
 from datetime import date, datetime
 
 

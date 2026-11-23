@@ -1,6 +1,6 @@
 from abc import ABC
 
-
+from servicios.validador import Validador
 
 class Persona(ABC):
 

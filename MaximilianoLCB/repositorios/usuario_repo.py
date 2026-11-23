@@ -1,6 +1,6 @@
 from modelos.rol import Rol
 from modelos.usuario import Usuario
-from repositorios.base import RepositorioBase
+from .base import RepositorioBase
 
 
 class UsuarioRepositorio(RepositorioBase):

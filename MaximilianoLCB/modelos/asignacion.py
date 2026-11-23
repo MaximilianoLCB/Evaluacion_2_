@@ -1,7 +1,7 @@
 from datetime import date
 
-from entidad_auditable import EntidadAuditable
-from estado_asignacion import EstadoAsignacion
+from modelos.entidad_auditable import EntidadAuditable
+from modelos.estado_asignacion import EstadoAsignacion
 
 
 class Asignacion(EntidadAuditable):

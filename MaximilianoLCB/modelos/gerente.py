@@ -1,7 +1,7 @@
 from datetime import date
 
-from empleado import Empleado
-
+from modelos.empleado import Empleado
+from reportes.reporte import ReporteHoras
 
 class Gerente(Empleado):
     def __init__(self, *args, nivel_autorizacion: int = 1, **kwargs):
