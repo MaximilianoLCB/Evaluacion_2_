@@ -20,13 +20,13 @@ class Reporte(ABC):
 
     @abstractmethod
     def generar(self) -> None:
-        """Llena self._datos; la primera fila corresponde a los encabezados."""
+    
 
     def get_datos(self) -> list:
         return list(self._datos)
 
     def exportar(self, exportador) -> str:
-        """Dependencia: el reporte usa un Exportador (PDF o Excel) sin conocer su formato."""
+    
         self.generar()
         return exportador.exportar(self)
 

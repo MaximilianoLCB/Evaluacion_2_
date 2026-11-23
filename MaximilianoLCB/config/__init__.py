@@ -1,4 +1,3 @@
-"""Configuración central. Lee las credenciales desde el archivo .env."""
 import os
 
 from dotenv import load_dotenv

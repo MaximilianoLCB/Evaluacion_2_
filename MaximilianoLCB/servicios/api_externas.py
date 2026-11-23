@@ -21,8 +21,7 @@ MONEDAS = {"USD": "dolar", "EUR": "euro"}
 
 
 def _get_json(url: str, params: dict | None = None) -> dict:
-    """GET con timeout, control de errores y códigos HTTP.
-    El detalle técnico va al log; al usuario solo llegan mensajes genéricos."""
+    
     try:
         resp = requests.get(url, params=params, timeout=config.HTTP_TIMEOUT)
     except requests.exceptions.Timeout:
