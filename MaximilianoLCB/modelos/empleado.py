@@ -67,7 +67,7 @@ class Empleado(Persona):
     def registros_horas(self):
         return list(self._registros_horas)
 
-    # --- comportamiento ---
+    # comportamiento
     def asignar_a_departamento(self, departamento) -> None:
         self._departamento = departamento
 
