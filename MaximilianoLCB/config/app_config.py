@@ -19,7 +19,7 @@ def conectar_db():
             password=DB_PASS,
             dsn=DB_DSN
         )
-# 
+
         return conn
     except Exception as e:
         print(f"[ERROR] No se pudo conectar a BD:")

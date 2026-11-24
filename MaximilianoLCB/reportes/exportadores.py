@@ -12,7 +12,7 @@ def _nombre_archivo(titulo: str, extension: str) -> str:
 
 
 def _seguro(valor):
-    
+    """Evita inyección de fórmulas al abrir el archivo en Excel."""
     if isinstance(valor, str) and valor[:1] in ("=", "+", "-", "@"):
         return "'" + valor
     return valor
