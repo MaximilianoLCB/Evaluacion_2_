@@ -1,19 +1,27 @@
-"""Configuración central. Lee las credenciales desde el archivo .env."""
 import os
+import traceback
 
+import oracledb
 from dotenv import load_dotenv
 
 load_dotenv()
 
-# Base de datos Oracle
-ORACLE_USER = os.getenv("DB_USER")
-ORACLE_PASSWORD = os.getenv("DB_PASS")
-ORACLE_DSN = os.getenv("DB_DSN")
+# CONSTANTES
+DB_DSN = os.getenv('DB_DSN')
+DB_PASS = os.getenv('DB_PASS')
+DB_USER = os.getenv('DB_USER')
 
-# Clave Fernet para cifrar datos sensibles (salarios)
-FERNET_KEY = os.getenv("ECOTECH_FERNET_KEY")
+def conectar_db():
+    """ Conexión a BD oracle """
+    try:
+        conn = oracledb.connect(
+            user=DB_USER,
+            password=DB_PASS,
+            dsn=DB_DSN
+        )
 
-# Parámetros de la aplicación
-MAX_INTENTOS_LOGIN = 3
-CARPETA_SALIDAS = "salidas"
-HTTP_TIMEOUT = 8
+        return conn
+    except Exception as e:
+        print(f"[ERROR] No se pudo conectar a BD:")
+        traceback.print_exc()
+        return None
