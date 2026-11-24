@@ -20,15 +20,14 @@ class Reporte(ABC):
 
     @abstractmethod
     def generar(self) -> None:
-    
 
-    def get_datos(self) -> list:
-        return list(self._datos)
+     def get_datos(self) -> list:
+         return list(self._datos)
 
-    def exportar(self, exportador) -> str:
-    
-        self.generar()
-        return exportador.exportar(self)
+     def exportar(self, exportador) -> str:
+        
+         self.generar()
+         return exportador.exportar(self)
 
 
 class ReporteHoras(Reporte):
@@ -46,12 +45,12 @@ class ReporteHoras(Reporte):
 
 
 class ReporteProyecto(Reporte):
-    def __init__(self, proyecto, registros: list):
+     def __init__(self, proyecto, registros: list):
         super().__init__(f"Proyecto {proyecto.nombre}")
         self._proyecto = proyecto
         self._registros = registros
 
-    def generar(self) -> None:
+     def generar(self) -> None:
         self._datos = [["Empleado", "Fecha", "Horas", "Tareas"]]
         for r in self._registros:
             self._datos.append([r.empleado.nombre, r.fecha.isoformat(), r.cantidad_horas, r.descripcion_tareas])
